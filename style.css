@@ -1,0 +1,143 @@
+/* VARIABLES DE COLOR */
+:root {
+  --color-principal: #6c5ce7;
+  --color-secundario: #a29bfe;
+  --color-fondo: #f5f6fa;
+  --color-texto: #2d3436;
+}
+
+
+/* GENERAL */
+body {
+  background: linear-gradient(135deg, #f5f6fa, #dfe6e9);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--color-texto);
+}
+
+
+/* NAVBAR */
+.navbar {
+  background: linear-gradient(90deg, var(--color-principal), var(--color-secundario));
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+/* TITULOS */
+h2 {
+  color: var(--color-texto);
+}
+
+
+/* CARDS */
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+  background-color: #ffffff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* IMAGENES */
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+
+/* BOTONES PRINCIPALES */
+.btn-dark {
+  background-color: var(--color-principal);
+  border: none;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.btn-dark:hover {
+  background-color: #5a4fcf;
+  transform: scale(1.03);
+}
+
+
+/* BOTON CARRITO */
+.btn-outline-light {
+  border-radius: 20px;
+}
+
+
+/* BOTON FINALIZAR */
+.btn-success {
+  background-color: #00b894;
+  border: none;
+  border-radius: 10px;
+}
+
+.btn-success:hover {
+  background-color: #00a383;
+}
+
+
+/* PRECIOS */
+.text-success {
+  color: #00b894 !important;
+  font-weight: bold;
+}
+
+
+/* CARRITO */
+#carrito .card {
+  border-radius: 15px;
+}
+
+
+/* LISTA CARRITO */
+.list-group-item {
+  border-radius: 8px !important;
+  margin-bottom: 6px;
+}
+
+
+/* TOTAL */
+#total {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+
+/* FORMULARIOS */
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #dcdde1;
+}
+
+.form-control:focus {
+  border-color: var(--color-principal);
+  box-shadow: 0 0 5px rgba(108, 92, 231, 0.3);
+}
+
+
+/* TICKET */
+#ticket .card {
+  border-radius: 15px;
+}
+
+
+/* ANIMACIONES */
+#carrito, #ticket {
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
